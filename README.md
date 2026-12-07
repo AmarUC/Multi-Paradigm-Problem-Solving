@@ -20,4 +20,4 @@ An even-sized list reports the arithmetic mean of the two middle values. When se
 
 ## Repository
 
-GitHub URL: https://github.com/AmarUC/integer-statistics-paradigms (publication pending).
+GitHub URL: https://github.com/AmarUC/Multi-Paradigm-Problem-Solving
